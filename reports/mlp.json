@@ -1,0 +1,12 @@
+{
+  "grad_check_rel_error": 1.9740056209689233e-10,
+  "test_accuracy": 0.9991666666666666,
+  "test_macro_f1": 0.9977072091628936,
+  "sklearn_macro_f1": 0.9977072091628936,
+  "per_class_f1": {
+    "normal": 0.9995244888254874,
+    "cpu_saturation": 0.991304347826087,
+    "memory_leak": 1.0,
+    "network_degradation": 1.0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "confusion": true,
+    "precision": true,
+    "recall": true,
+    "f1": true,
+    "roc_auc": true
+  },
+  "test_auc": 0.9996487844749966,
+  "threshold_f1": 0.31872123229776894,
+  "threshold_cost": 0.15791408363376735,
+  "cv": {
+    "0.0001": {
+      "val_logloss_mean": 0.011566723270655678,
+      "val_logloss_std": 0.003168524984566044,
+      "val_auc_mean": 0.9998699832975543
+    },
+    "0.001": {
+      "val_logloss_mean": 0.023419479795033133,
+      "val_logloss_std": 0.003618844844326559,
+      "val_auc_mean": 0.9998429682372066
+    },
+    "0.01": {
+      "val_logloss_mean": 0.06840169885853684,
+      "val_logloss_std": 0.004705583256108573,
+      "val_auc_mean": 0.9985901081520684
+    },
+    "0.1": {
+      "val_logloss_mean": 0.17102549559823885,
+      "val_logloss_std": 0.008896429415159184,
+      "val_auc_mean": 0.9633064773194816
+    },
+    "1.0": {
+      "val_logloss_mean": 0.29128122518367433,
+      "val_logloss_std": 0.012156444210470968,
+      "val_auc_mean": 0.9219139995106687
+    }
+  },
+  "best_lambda_cv": 0.0001
+}

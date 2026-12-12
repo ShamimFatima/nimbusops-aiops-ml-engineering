@@ -1,0 +1,15 @@
+{
+  "max_diff_logpdf_scipy": 1.3642420526593924e-12,
+  "chi2_threshold": 26.12448155837614,
+  "val_normal_mean_d2": 8.215844746288232,
+  "val_normal_fpr": 0.0009478672985781991,
+  "test_auc": 0.9998786710004534,
+  "test_precision": 0.9932432432432432,
+  "test_recall": 0.9865771812080537,
+  "threshold_f1": 24.22250694712801,
+  "per_category_recall": {
+    "cpu_saturation": 0.9655172413793104,
+    "memory_leak": 1.0,
+    "network_degradation": 1.0
+  }
+}
